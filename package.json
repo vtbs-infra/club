@@ -63,7 +63,7 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "6.3.0",
     "@vitest/coverage-v8": "5.1.2",
-    "concurrently": "^10.0.7",
+    "concurrently": "^10.1.0",
     "drizzle-kit": "^0.31.11",
     "lucide-react": "^1.85.0",
     "oxlint": "1.96.0",
