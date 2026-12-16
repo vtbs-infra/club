@@ -76,7 +76,7 @@
     "read-excel-file": "^9.3.28",
     "tsx": "^4.23.16",
     "typescript": "7.0.2",
-    "vite": "8.4.2",
+    "vite": "8.4.4",
     "vitest": "5.1.2"
   },
   "allowScripts": {
