@@ -50,7 +50,7 @@
     "postgres": "^4.3.0",
     "sharp": "0.35.6",
     "temporal-polyfill": "1.0.9",
-    "typebox": "1.4.10",
+    "typebox": "1.4.12",
     "write-excel-file": "4.1.21"
   },
   "devDependencies": {
