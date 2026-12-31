@@ -73,7 +73,7 @@
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-router-dom": "^7.18.8",
-    "read-excel-file": "^9.3.34",
+    "read-excel-file": "^9.3.35",
     "tsx": "^4.23.18",
     "typescript": "7.1.2",
     "vite": "8.4.6",
